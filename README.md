@@ -1,1 +1,2 @@
-# City-Energy-Consumption-Analysis-Prediction-System
+This project analyzes daily electricity usage across 5 city zones using a synthetic 1-year dataset. It explores the impact of temperature, humidity, and special events on energy consumption through visualizations and correlation analysis.
+A Linear Regression model is built to predict next-day electricity demand per zone, evaluated using Mean Absolute Error (MAE). The system also includes an interactive console interface for user-based predictions.
